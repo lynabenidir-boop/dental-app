@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #111;
+}
+
+/* LINKS */
+a {
+  transition: 0.2s;
+}
+
+a:hover {
+  background: #2a2a2a !important;
+  transform: translateX(3px);
+}
+
+/* CARDS GLOBAL */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+/* BUTTON */
+.btn {
+  background: linear-gradient(135deg, #111, #333);
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+}
+
+/* INPUT */
+.input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  margin: 6px 0;
+  width: 250px;
+}
+
+.input:focus {
+  border-color: #111;
+}
